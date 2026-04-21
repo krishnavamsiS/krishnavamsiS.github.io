@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krishna Vamsi — AI Engineer</title>
+    <meta name="description" content="Krishna Vamsi — AI Engineer crafting Generative AI, Agentic AI and ML systems at Microsoft, Toyota, KeyBank, Google." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- ============== LOADER ============== -->
+    <div class="loader" id="loader">
+        <div class="loader__inner">
+            <div class="loader__name">
+                <span>K</span><span>R</span><span>I</span><span>S</span><span>H</span><span>N</span><span>A</span>
+                <span class="sp">&nbsp;</span>
+                <span>V</span><span>A</span><span>M</span><span>S</span><span>I</span>
+            </div>
+            <div class="loader__bar"><div class="loader__bar-fill"></div></div>
+            <div class="loader__status">Initializing neural world<span class="dots"></span></div>
+        </div>
+    </div>
+
+    <!-- ============== CUSTOM CURSOR ============== -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- ============== NOISE + GRADIENT LAYERS ============== -->
+    <div class="bg-grid"></div>
+    <div class="bg-gradient"></div>
+
+    <!-- ============== 3D PARTICLE WORLD ============== -->
+    <canvas id="world-canvas"></canvas>
+
+    <!-- ============== NAV ============== -->
+    <nav class="nav" id="nav">
+        <a href="#home" class="nav__logo" data-cursor="hover">
+            <span class="nav__logo-dot"></span>
+            KV<span class="nav__logo-slash">/</span>AI
+        </a>
+        <ul class="nav__links">
+            <li><a href="#about" data-cursor="hover"><span>01</span>About</a></li>
+            <li><a href="#experience" data-cursor="hover"><span>02</span>Experience</a></li>
+            <li><a href="#skills" data-cursor="hover"><span>03</span>Skills</a></li>
+            <li><a href="#achievements" data-cursor="hover"><span>04</span>Impact</a></li>
+            <li><a href="#contact" data-cursor="hover"><span>05</span>Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav__cta magnetic" data-cursor="hover">
+            <span>Let's talk</span>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="nav__toggle" id="navToggle" aria-label="Menu"><span></span><span></span></button>
+    </nav>
+
+    <!-- ============== HERO ============== -->
+    <section class="hero" id="home">
+        <div class="hero__bg-ring"></div>
+        <div class="hero__bg-ring hero__bg-ring--2"></div>
+
+        <div class="hero__container">
+            <div class="hero__tag reveal-up">
+                <span class="hero__tag-dot"></span>
+                Available for new opportunities · Dallas, TX
+            </div>
+
+            <h1 class="hero__title">
+                <span class="hero__line reveal-mask"><span>I build</span></span>
+                <span class="hero__line reveal-mask"><span>intelligent</span></span>
+                <span class="hero__line reveal-mask">
+                    <span class="hero__gradient">agentic systems.</span>
+                </span>
+            </h1>
+
+            <div class="hero__subtitle reveal-up">
+                <span class="hero__role">
+                    <span class="hero__role-prefix">&gt;</span>
+                    <span id="typed"></span><span class="hero__cursor-blink">_</span>
+                </span>
+            </div>
+
+            <p class="hero__description reveal-up">
+                AI Engineer at <strong>Microsoft</strong>, shipping Generative AI, LLM, and
+                multi-agent systems across cloud platforms. Ex <strong>Toyota</strong>,
+                <strong>KeyBank</strong>, <strong>Google</strong> — Google Developer Expert (ML).
+            </p>
+
+            <div class="hero__actions reveal-up">
+                <a href="#experience" class="btn btn--primary magnetic" data-cursor="hover">
+                    <span>Explore my world</span>
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#contact" class="btn btn--ghost magnetic" data-cursor="hover">
+                    <span>Get in touch</span>
+                </a>
+            </div>
+
+            <div class="hero__stats reveal-up">
+                <div class="stat">
+                    <div class="stat__num" data-count="6">0</div>
+                    <div class="stat__label">Years<br/>in AI/ML</div>
+                </div>
+                <div class="stat">
+                    <div class="stat__num" data-count="95">0<span>%</span></div>
+                    <div class="stat__label">Fewer LLM<br/>hallucinations</div>
+                </div>
+                <div class="stat">
+                    <div class="stat__num" data-count="3">0<span>×</span></div>
+                    <div class="stat__label">Faster team<br/>adoption</div>
+                </div>
+                <div class="stat">
+                    <div class="stat__num" data-count="4">0<span>.0</span></div>
+                    <div class="stat__label">GPA<br/>MS Analytics</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__scroll">
+            <span>Scroll</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+
+        <div class="hero__side hero__side--left">
+            <a href="https://www.linkedin.com/in/krishnavamsis/" target="_blank" rel="noopener" data-cursor="hover">LinkedIn</a>
+            <a href="mailto:Krishnavamsis574@gmail.com" data-cursor="hover">Email</a>
+        </div>
+        <div class="hero__side hero__side--right">
+            <span>Dallas, TX → 40.7128°N</span>
+        </div>
+    </section>
+
+    <!-- ============== ABOUT ============== -->
+    <section class="about" id="about">
+        <div class="section__header">
+            <div class="section__badge"><span>01</span> About</div>
+            <h2 class="section__title reveal-mask">
+                <span>An engineer who turns</span><br/>
+                <span class="hero__gradient">research into production.</span>
+            </h2>
+        </div>
+
+        <div class="about__grid">
+            <div class="about__text reveal-up">
+                <p class="about__lead">
+                    I'm <strong>Krishna Vamsi</strong> — an AI Engineer specializing in
+                    <em>Generative AI</em>, <em>Agentic AI</em>, and large-scale ML systems.
+                    Currently at Microsoft, designing production-grade LLM and multi-agent
+                    workflows on Azure Foundry.
+                </p>
+                <p>
+                    Over the last six years I've shipped AI across Microsoft, Toyota North America,
+                    KeyBank, and Google — orchestrating RAG pipelines, fine-tuning LLMs with LoRA/QLoRA,
+                    and standing up observable, governed AI platforms used by non-AI teams.
+                </p>
+                <p>
+                    I'm a recognized <strong>Google Developer Expert (ML)</strong>, and I hold a
+                    Master's in Business Analytics from Texas A&amp;M University, Commerce —
+                    graduated with a <strong>4.0 GPA</strong>.
+                </p>
+
+                <div class="about__chips">
+                    <span class="chip">Generative AI</span>
+                    <span class="chip">Agentic AI</span>
+                    <span class="chip">MCP</span>
+                    <span class="chip">RAG</span>
+                    <span class="chip">Azure Foundry</span>
+                    <span class="chip">AWS Bedrock</span>
+                    <span class="chip">LangGraph</span>
+                    <span class="chip">Fine-tuning</span>
+                </div>
+            </div>
+
+            <div class="about__card reveal-up">
+                <div class="about__card-glow"></div>
+                <div class="about__card-head">
+                    <div class="about__avatar">
+                        <div class="about__avatar-ring"></div>
+                        <div class="about__avatar-inner">KV</div>
+                    </div>
+                    <div>
+                        <div class="about__name">Krishna Vamsi</div>
+                        <div class="about__role">AI Engineer · Microsoft</div>
+                    </div>
+                    <span class="about__status">
+                        <span class="pulse"></span>Online
+                    </span>
+                </div>
+
+                <ul class="about__meta">
+                    <li><span>Location</span><strong>Dallas, Texas</strong></li>
+                    <li><span>Focus</span><strong>Gen AI · Agentic · MCP</strong></li>
+                    <li><span>Stack</span><strong>Python · Azure · AWS · GCP</strong></li>
+                    <li><span>Education</span><strong>MS, Texas A&amp;M · 4.0</strong></li>
+                    <li><span>Recognition</span><strong>Google Developer Expert</strong></li>
+                </ul>
+
+                <div class="about__console">
+                    <div class="about__console-head">
+                        <span></span><span></span><span></span>
+                        <em>~/kv/profile.json</em>
+                    </div>
+                    <pre class="about__console-body"><code><span class="tk-p">{</span>
+  <span class="tk-k">"role"</span>: <span class="tk-s">"AI Engineer"</span>,
+  <span class="tk-k">"company"</span>: <span class="tk-s">"Microsoft"</span>,
+  <span class="tk-k">"building"</span>: <span class="tk-p">[</span>
+    <span class="tk-s">"multi-agent systems"</span>,
+    <span class="tk-s">"RAG pipelines"</span>,
+    <span class="tk-s">"MCP-standardized A2A"</span>
+  <span class="tk-p">]</span>,
+  <span class="tk-k">"open_to"</span>: <span class="tk-s">"new opportunities"</span>
+<span class="tk-p">}</span></code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== EXPERIENCE ============== -->
+    <section class="experience" id="experience">
+        <div class="section__header">
+            <div class="section__badge"><span>02</span> Experience</div>
+            <h2 class="section__title reveal-mask">
+                <span>A timeline of</span>
+                <span class="hero__gradient">shipped AI.</span>
+            </h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline__line"><div class="timeline__progress" id="tlProgress"></div></div>
+
+            <article class="tl-item reveal-up">
+                <div class="tl-item__dot"></div>
+                <div class="tl-item__meta">
+                    <span class="tl-item__date">Dec 2025 — Present</span>
+                    <span class="tl-item__loc">Dallas, TX</span>
+                </div>
+                <div class="tl-item__card" data-tilt>
+                    <div class="tl-item__card-glow"></div>
+                    <div class="tl-item__head">
+                        <h3>AI Engineer</h3>
+                        <span class="tl-item__company">Microsoft</span>
+                    </div>
+                    <p class="tl-item__summary">
+                        Building production multi-agent systems on Azure Foundry with the Microsoft
+                        Agent Framework — MCP-standardized A2A handoffs between Claude and
+                        Azure OpenAI agents.
+                    </p>
+                    <ul class="tl-item__bullets">
+                        <li>Orchestrated multi-agent workflows with <strong>Microsoft Agent Framework</strong>, Azure Functions for stateful coordination and Cosmos DB vector search.</li>
+                        <li>Integrated <strong>Azure SRE Agent (Preview)</strong> — KQL queries, dynamic thresholds, incident automation across AKS/App Service with human-in-loop approvals.</li>
+                        <li>RAG pipelines with Cosmos DB vector search cut triage hallucinations by <strong>95%</strong>.</li>
+                        <li>Privacy guardrails via Azure Content Safety + Purview; PII redaction pipelines for compliant inference.</li>
+                        <li>Standardized agent integration SDKs — lifted internal team adoption <strong>3×</strong>.</li>
+                    </ul>
+                    <div class="tl-item__tags">
+                        <span>Microsoft Agent Framework</span>
+                        <span>Azure Foundry</span>
+                        <span>MCP · A2A</span>
+                        <span>Cosmos DB Vector</span>
+                        <span>Azure SRE</span>
+                        <span>GitHub Actions</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tl-item reveal-up">
+                <div class="tl-item__dot"></div>
+                <div class="tl-item__meta">
+                    <span class="tl-item__date">Feb 2025 — Dec 2025</span>
+                    <span class="tl-item__loc">Plano, TX</span>
+                </div>
+                <div class="tl-item__card" data-tilt>
+                    <div class="tl-item__card-glow"></div>
+                    <div class="tl-item__head">
+                        <h3>AI / Machine Learning Engineer</h3>
+                        <span class="tl-item__company">Toyota North America</span>
+                    </div>
+                    <p class="tl-item__summary">
+                        Stood up Gemini Enterprise + GPT-4/Claude 3 powered agents for real-world
+                        business workflows behind production SLAs.
+                    </p>
+                    <ul class="tl-item__bullets">
+                        <li>Orchestrated autonomous agents with <strong>LangChain &amp; LangGraph</strong> — prompt chains, RAG, multi-model LLM calls.</li>
+                        <li>Modular FastAPI backend services with IAM, encryption and PII redaction aligned to enterprise governance.</li>
+                        <li>Pinecone / Qdrant vector stores + semantic retrieval to sharpen context-aware agents.</li>
+                        <li>Serverless inference (AWS Lambda, Bedrock) + CloudWatch SLO/SLI monitoring.</li>
+                        <li>CloudFormation IaC versioned model + service rollouts with rollback.</li>
+                    </ul>
+                    <div class="tl-item__tags">
+                        <span>LangGraph</span><span>Gemini</span><span>FastAPI</span>
+                        <span>AWS Bedrock</span><span>Pinecone</span><span>Docker</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tl-item reveal-up">
+                <div class="tl-item__dot"></div>
+                <div class="tl-item__meta">
+                    <span class="tl-item__date">Jan 2024 — Jan 2025</span>
+                    <span class="tl-item__loc">Dallas, TX</span>
+                </div>
+                <div class="tl-item__card" data-tilt>
+                    <div class="tl-item__card-glow"></div>
+                    <div class="tl-item__head">
+                        <h3>ML Engineer</h3>
+                        <span class="tl-item__company">KeyBank</span>
+                    </div>
+                    <p class="tl-item__summary">
+                        Drove AI-powered customer support and analytics — boosted
+                        efficiency and adoption across client-facing surfaces.
+                    </p>
+                    <ul class="tl-item__bullets">
+                        <li>NLP (classifiers, NER, NLG) + GenAI modules — full lifecycle from build to retrain.</li>
+                        <li>Multi-channel chatbots — Slack, WhatsApp, Facebook Messenger.</li>
+                        <li>Google Dataflow ETL + real-time ingestion for training/inference at scale.</li>
+                        <li>LangChain agents, RAG with LlamaIndex + vector search, AWS Guardrails.</li>
+                        <li>Fine-tuned LLMs on domain data; delivered Vertex AI NLP + CV + predictive analytics.</li>
+                    </ul>
+                    <div class="tl-item__tags">
+                        <span>LangChain</span><span>LlamaIndex</span><span>Vertex AI</span>
+                        <span>AWS Guardrails</span><span>GCP Dataflow</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tl-item reveal-up">
+                <div class="tl-item__dot"></div>
+                <div class="tl-item__meta">
+                    <span class="tl-item__date">Jul 2019 — Aug 2022</span>
+                    <span class="tl-item__loc">Hyderabad, India</span>
+                </div>
+                <div class="tl-item__card" data-tilt>
+                    <div class="tl-item__card-glow"></div>
+                    <div class="tl-item__head">
+                        <h3>Data Scientist</h3>
+                        <span class="tl-item__company">.efficiently</span>
+                    </div>
+                    <p class="tl-item__summary">
+                        Computer vision, predictive models and time-series forecasting —
+                        shipped classifiers and OCR pipelines to production.
+                    </p>
+                    <ul class="tl-item__bullets">
+                        <li>Image enhancement + SIFT feature extraction; VGG-based classifiers with continuous retraining.</li>
+                        <li>LoRA / QLoRA fine-tuning — cut compute cost while keeping accuracy.</li>
+                        <li>S3-backed training data pipeline, DevOps CI/CD for ML services.</li>
+                        <li>Production monitoring + root-cause analysis for deployed models on AWS.</li>
+                    </ul>
+                    <div class="tl-item__tags">
+                        <span>LoRA / QLoRA</span><span>VGG</span><span>OCR · SIFT</span>
+                        <span>AWS S3</span><span>Python</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tl-item reveal-up">
+                <div class="tl-item__dot"></div>
+                <div class="tl-item__meta">
+                    <span class="tl-item__date">May 2019 — Jul 2019</span>
+                    <span class="tl-item__loc">India</span>
+                </div>
+                <div class="tl-item__card" data-tilt>
+                    <div class="tl-item__card-glow"></div>
+                    <div class="tl-item__head">
+                        <h3>Machine Learning Intern</h3>
+                        <span class="tl-item__company">Google</span>
+                    </div>
+                    <p class="tl-item__summary">
+                        Contributed to Search ranking + YouTube recommendation systems inside Google's
+                        internal research infrastructure.
+                    </p>
+                    <ul class="tl-item__bullets">
+                        <li>TensorFlow neural nets on Google's internal infra; Python + SQL data pipelines.</li>
+                        <li>A/B testing + dashboards to measure model lift and inference speed.</li>
+                        <li>Cross-functional debugging of ML pipeline components.</li>
+                    </ul>
+                    <div class="tl-item__tags">
+                        <span>TensorFlow</span><span>A/B Testing</span><span>Ranking</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ============== SKILLS ============== -->
+    <section class="skills" id="skills">
+        <div class="section__header">
+            <div class="section__badge"><span>03</span> Skills</div>
+            <h2 class="section__title reveal-mask">
+                <span>A constellation of</span>
+                <span class="hero__gradient">what I ship with.</span>
+            </h2>
+        </div>
+
+        <div class="skills__grid">
+            <div class="skill-card reveal-up" data-tilt>
+                <div class="skill-card__glow"></div>
+                <div class="skill-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1 3-6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <h3>Generative AI</h3>
+                <div class="skill-card__tags">
+                    <span>Llama Index</span><span>RAG</span><span>Gemini</span>
+                    <span>Prompt Eng.</span><span>LLM Fine-tuning</span>
+                    <span>GitHub Copilot</span><span>Sourcegraph Cody</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal-up" data-tilt>
+                <div class="skill-card__glow"></div>
+                <div class="skill-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="4" cy="6" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="6" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="4" cy="18" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="18" r="2" stroke="currentColor" stroke-width="1.5"/><path d="M6 7l4 3m8-3l-4 3m-8 8l4-3m8 3l-4-3" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <h3>Agentic AI</h3>
+                <div class="skill-card__tags">
+                    <span>LangChain</span><span>LangGraph</span><span>LangSmith</span>
+                    <span>AutoGen</span><span>Assistants API</span>
+                    <span>MS Agent Framework</span><span>MCP · A2A</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal-up" data-tilt>
+                <div class="skill-card__glow"></div>
+                <div class="skill-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </div>
+                <h3>Languages & Libraries</h3>
+                <div class="skill-card__tags">
+                    <span>Python</span><span>Java</span><span>C#</span><span>SAS</span>
+                    <span>Pandas</span><span>NumPy</span><span>Scikit-Learn</span>
+                    <span>Keras</span><span>TensorFlow</span><span>Hugging Face</span>
+                    <span>FastAPI</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal-up" data-tilt>
+                <div class="skill-card__glow"></div>
+                <div class="skill-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M3 15a5 5 0 0 1 5-5 6 6 0 0 1 11.5-1A4 4 0 0 1 19 17H8a5 5 0 0 1-5-2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <h3>Cloud</h3>
+                <div class="skill-card__tags">
+                    <span>AWS</span><span>Azure</span><span>GCP</span>
+                    <span>AWS Bedrock</span><span>SageMaker</span>
+                    <span>Lambda</span><span>Step Functions</span>
+                    <span>CloudFormation</span><span>OpenSearch</span>
+                    <span>Vertex AI</span><span>BigQuery</span>
+                    <span>Dataflow</span><span>Azure OpenAI</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal-up" data-tilt>
+                <div class="skill-card__glow"></div>
+                <div class="skill-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.5"/><path d="M4 9h16M9 4v16" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <h3>NLP</h3>
+                <div class="skill-card__tags">
+                    <span>RNN</span><span>LSTM</span>
+                    <span>Transformers</span><span>BERT · GPT</span>
+                    <span>spaCy</span><span>NLTK</span>
+                    <span>TextBlob</span><span>Stanford NLP</span>
+                    <span>Gensim</span><span>ASR</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal-up" data-tilt>
+                <div class="skill-card__glow"></div>
+                <div class="skill-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V8m6 12V4m6 16v-8m4 8V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </div>
+                <h3>ML Ops & Techniques</h3>
+                <div class="skill-card__tags">
+                    <span>LoRA / QLoRA</span><span>Model Quantization</span>
+                    <span>Neural Networks</span><span>Time Series</span>
+                    <span>A/B Testing</span><span>Hypothesis Testing</span>
+                    <span>EDA</span><span>Predictive Analytics</span>
+                    <span>STT · TTS</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Certifications strip -->
+        <div class="certs reveal-up">
+            <div class="certs__title">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7l3-7z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                Certifications
+            </div>
+            <div class="certs__track">
+                <div class="certs__row">
+                    <span class="cert">Oracle Cloud Infra 2025 — Generative AI Professional</span>
+                    <span class="cert">Model Context Protocol — Anthropic</span>
+                    <span class="cert">Academy Accreditation — Generative AI</span>
+                    <span class="cert">Data Science Essentials with Python</span>
+                    <span class="cert">Machine Learning</span>
+                    <span class="cert">SQL Advanced</span>
+                    <span class="cert">Building RAG Apps</span>
+                    <span class="cert">Building AI Agents with MongoDB</span>
+                    <!-- duplicated for seamless scroll -->
+                    <span class="cert">Oracle Cloud Infra 2025 — Generative AI Professional</span>
+                    <span class="cert">Model Context Protocol — Anthropic</span>
+                    <span class="cert">Academy Accreditation — Generative AI</span>
+                    <span class="cert">Data Science Essentials with Python</span>
+                    <span class="cert">Machine Learning</span>
+                    <span class="cert">SQL Advanced</span>
+                    <span class="cert">Building RAG Apps</span>
+                    <span class="cert">Building AI Agents with MongoDB</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== ACHIEVEMENTS / IMPACT ============== -->
+    <section class="impact" id="achievements">
+        <div class="section__header">
+            <div class="section__badge"><span>04</span> Impact</div>
+            <h2 class="section__title reveal-mask">
+                <span>Selected wins</span>
+                <span class="hero__gradient">& recognition.</span>
+            </h2>
+        </div>
+
+        <div class="impact__grid">
+            <div class="impact__card impact__card--feature reveal-up" data-tilt>
+                <div class="impact__card-glow"></div>
+                <div class="impact__badge">GDE</div>
+                <h3>Google Developer Expert — ML</h3>
+                <p>
+                    Recognized by Google for exemplary expertise in ML and open-source.
+                    Part of a global community of ~1,000 experts worldwide.
+                </p>
+                <span class="impact__date">Jun 2024 — Present</span>
+            </div>
+
+            <div class="impact__card reveal-up" data-tilt>
+                <div class="impact__card-glow"></div>
+                <div class="impact__metric">95<span>%</span></div>
+                <h4>Fewer hallucinations</h4>
+                <p>Cosmos DB vector search + RAG on Microsoft Agent Framework — platform triage dropped hallucinated outputs by 95%.</p>
+            </div>
+
+            <div class="impact__card reveal-up" data-tilt>
+                <div class="impact__card-glow"></div>
+                <div class="impact__metric">3<span>×</span></div>
+                <h4>Adoption lift</h4>
+                <p>Standardized agent integration SDKs — internal teams onboarded AI features 3× faster.</p>
+            </div>
+
+            <div class="impact__card reveal-up" data-tilt>
+                <div class="impact__card-glow"></div>
+                <div class="impact__metric">4.0</div>
+                <h4>Texas A&amp;M GPA</h4>
+                <p>MS in Business Analytics — Texas A&amp;M University, Commerce, Dec 2023.</p>
+            </div>
+
+            <div class="impact__card reveal-up" data-tilt>
+                <div class="impact__card-glow"></div>
+                <div class="impact__metric">10<span>%</span></div>
+                <h4>Tumor detection accuracy</h4>
+                <p>GDSC AI hackathon — CNN-based tumor detection; improved accuracy through iterative testing.</p>
+            </div>
+
+            <div class="impact__card reveal-up" data-tilt>
+                <div class="impact__card-glow"></div>
+                <div class="impact__metric">4</div>
+                <h4>Enterprises shipped for</h4>
+                <p>Microsoft · Toyota · KeyBank · Google — production AI across finance, auto and Big Tech.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== CONTACT ============== -->
+    <section class="contact" id="contact">
+        <div class="contact__bg"></div>
+
+        <div class="contact__container">
+            <div class="section__badge section__badge--center"><span>05</span> Contact</div>
+
+            <h2 class="contact__title reveal-mask">
+                <span>Let's build</span><br/>
+                <span class="hero__gradient">something intelligent.</span>
+            </h2>
+
+            <p class="contact__sub reveal-up">
+                Always interested in Gen AI / Agentic AI roles, research collaborations, and speaking.
+            </p>
+
+            <div class="contact__links reveal-up">
+                <a href="mailto:Krishnavamsis574@gmail.com" class="contact__link magnetic" data-cursor="hover">
+                    <span class="contact__link-label">Email</span>
+                    <span class="contact__link-val">Krishnavamsis574@gmail.com</span>
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </a>
+                <a href="tel:+14698440263" class="contact__link magnetic" data-cursor="hover">
+                    <span class="contact__link-label">Phone</span>
+                    <span class="contact__link-val">(469) 844-0263</span>
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/krishnavamsis/" target="_blank" rel="noopener" class="contact__link magnetic" data-cursor="hover">
+                    <span class="contact__link-label">LinkedIn</span>
+                    <span class="contact__link-val">linkedin.com/in/krishnavamsis</span>
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </a>
+            </div>
+
+            <div class="contact__cta">
+                <a href="mailto:Krishnavamsis574@gmail.com?subject=Opportunity%20for%20Krishna%20Vamsi"
+                   class="btn btn--huge magnetic" data-cursor="hover">
+                    <span>Say hello</span>
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer__row">
+                <span>© <span id="year"></span> Krishna Vamsi · Crafted with animations, coffee and curiosity.</span>
+                <span class="footer__tag">Dallas, TX — available worldwide</span>
+            </div>
+        </footer>
+    </section>
+
+    <!-- ============== SCRIPTS ============== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
